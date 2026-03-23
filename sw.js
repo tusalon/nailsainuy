@@ -1,22 +1,22 @@
-// sw.js - Service Worker para Sun by Oda
+// sw.js - Service Worker para Nailsainuy
 
-const CACHE_NAME = 'sun-by-oda-v1';
+const CACHE_NAME = 'nailsainuy-v1';
 const urlsToCache = [
-  '/sun-by-oda/',
-  '/sun-by-oda/index.html',
-  '/sun-by-oda/admin.html',
-  '/sun-by-oda/admin-login.html',
-  '/sun-by-oda/setup-wizard.html',
-  '/sun-by-oda/editar-negocio.html',
-  '/sun-by-oda/manifest.json',
-  '/sun-by-oda/icons/icon-72x72.png',
-  '/sun-by-oda/icons/icon-96x96.png',
-  '/sun-by-oda/icons/icon-128x128.png',
-  '/sun-by-oda/icons/icon-144x144.png',
-  '/sun-by-oda/icons/icon-152x152.png',
-  '/sun-by-oda/icons/icon-192x192.png',
-  '/sun-by-oda/icons/icon-384x384.png',
-  '/sun-by-oda/icons/icon-512x512.png'
+  '/nailsainuy/',
+  '/nailsainuy/index.html',
+  '/nailsainuy/admin.html',
+  '/nailsainuy/admin-login.html',
+  '/nailsainuy/setup-wizard.html',
+  '/nailsainuy/editar-negocio.html',
+  '/nailsainuy/manifest.json',
+  '/nailsainuy/icons/icon-72x72.png',
+  '/nailsainuy/icons/icon-96x96.png',
+  '/nailsainuy/icons/icon-128x128.png',
+  '/nailsainuy/icons/icon-144x144.png',
+  '/nailsainuy/icons/icon-152x152.png',
+  '/nailsainuy/icons/icon-192x192.png',
+  '/nailsainuy/icons/icon-384x384.png',
+  '/nailsainuy/icons/icon-512x512.png'
 ];
 
 // ============================================
@@ -108,7 +108,7 @@ self.addEventListener('fetch', event => {
           }
           // Si no hay cache y es imagen, devolver icon por defecto
           if (event.request.url.match(/\.(jpg|jpeg|png|gif|svg|webp)$/)) {
-            return caches.match('/sun-by-oda/icons/icon-192x192.png');
+            return caches.match('/nailsainuy/icons/icon-192x192.png');
           }
           return new Response('Error de red', { status: 408 });
         });
@@ -138,6 +138,6 @@ self.addEventListener('message', event => {
   }
 });
 
-console.log('✅ Service Worker configurado para Sun by Oda');
+console.log('✅ Service Worker configurado para Nailsainuy');
 console.log('📦 Cache:', CACHE_NAME);
 console.log('📄 Archivos a cachear:', urlsToCache.length);
