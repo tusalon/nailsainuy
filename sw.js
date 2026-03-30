@@ -2,21 +2,21 @@
 
 const CACHE_NAME = 'nailsainuy-v1';
 const urlsToCache = [
-  '/nailsainuy/',
-  '/nailsainuy/index.html',
-  '/nailsainuy/admin.html',
-  '/nailsainuy/admin-login.html',
-  '/nailsainuy/setup-wizard.html',
-  '/nailsainuy/editar-negocio.html',
-  '/nailsainuy/manifest.json',
-  '/nailsainuy/icons/icon-72x72.png',
-  '/nailsainuy/icons/icon-96x96.png',
-  '/nailsainuy/icons/icon-128x128.png',
-  '/nailsainuy/icons/icon-144x144.png',
-  '/nailsainuy/icons/icon-152x152.png',
-  '/nailsainuy/icons/icon-192x192.png',
-  '/nailsainuy/icons/icon-384x384.png',
-  '/nailsainuy/icons/icon-512x512.png'
+  "/nailsainuy/",
+  "/nailsainuy/index.html",
+  "/nailsainuy/admin.html",
+  "/nailsainuy/admin-login.html",
+  "/nailsainuy/setup-wizard.html",
+  "/nailsainuy/editar-negocio.html",
+  "/nailsainuy/manifest.json",
+  "/nailsainuy/icons/icon-72x72.png",
+  "/nailsainuy/icons/icon-96x96.png",
+  "/nailsainuy/icons/icon-128x128.png",
+  "/nailsainuy/icons/icon-144x144.png",
+  "/nailsainuy/icons/icon-152x152.png",
+  "/nailsainuy/icons/icon-192x192.png",
+  "/nailsainuy/icons/icon-384x384.png",
+  "/nailsainuy/icons/icon-512x512.png"
 ];
 
 // ============================================
